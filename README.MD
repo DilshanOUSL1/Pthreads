@@ -141,15 +141,10 @@ All allocated memory for matrices is released before the program exits.
 
 ---
 
-## 🤝 Contributing
-
-Have an idea to improve thread balancing or matrix generation?
-Feel free to fork the repo, submit pull requests, or raise issues!
-
----
 
 ## 📄 License
 
 This project is licensed under the **MIT License**.
 
 ---
+
